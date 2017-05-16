@@ -1,6 +1,8 @@
 # Creation
 In order to send an POJO you have to :
-1. Create POJO which implements **com.koniosoftworks.kvstreaming.domain.dto.NetworkSerializable**. POJO should have an empty constructor. POJO how to serialize/deserealize
+1. Create POJO which:
+  1. implements **com.koniosoftworks.kvstreaming.domain.dto.NetworkSerializable**
+  2. define an empty constructor
 2. Create PacketType with Model = POCO from **1**
 
 # Serializer/Deserializer
